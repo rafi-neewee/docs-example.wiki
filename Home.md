@@ -1,9 +1,9 @@
 # Authentication
 
-This is a request for authentication 
+Add your long description here. This is a request for authentication. 
 
-Request Method : **POST**
-Permission Level : Everyone 
+### Request Method : **POST**
+### Permission Level: Everyone 
 
 | Parameter | Default | Description                      |
 |-----------|---------|----------------------------------|
@@ -11,12 +11,13 @@ Permission Level : Everyone
 | email id  | NULL    | Email of the specific user       |
 | Password  | NULL    | password of the specific user    |
 
+### HTTP Req
 `curl https://someRandomURL.com/auth`
 
-Return : 
+### Return : 
 1. token: `someRandomeToken123456789`
 
-Error : 
+### Error : 
 1. Error code 
 2. Error Message in json
 
